@@ -1,0 +1,66 @@
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #1a1a1a;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 18px;
+    font-size: 1rem;
+    background-color: #2d7a2d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: #235e23;
+}
+
+#player-info {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+#player-info th,
+#player-info td {
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#player-info th {
+    width: 30%;
+    color: #555;
+    font-weight: 600;
+}
+
+#error-output {
+    color: #b00020;
+}
+
+#skin-render {
+    display: block;
+    margin-top: 10px;
+}

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.mc-api.io)",
+      "WebFetch(domain:mc-api.io)"
+    ]
+  }
+}

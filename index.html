@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>Gabriel Writes Code</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <label for="player-name">Minecraft Player Name</label>
+        <input id="player-name" type="text" placeholder="Enter player name" />
+        <button onclick="handleFetch()">Fetch UUID</button>
+        <table id="player-info" hidden>
+            <tr>
+                <th>Username</th>
+                <td id="name-output"></td>
+            </tr>
+            <tr>
+                <th>UUID</th>
+                <td id="uuid-output" style="font-family: monospace;"></td>
+            </tr>
+            <tr>
+                <th>Cached at</th>
+                <td id="cached-output"></td>
+            </tr>
+        </table>
+        <p id="error-output"></p>
+        <img id="skin-render" src="" alt="" hidden />
+    </body>
+    <script src="mcapi.js"></script>
+</html>
